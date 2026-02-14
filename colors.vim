@@ -9,3 +9,6 @@ let g:lightline = {
 "Use this for dracula theme
 "highlight Normal guibg=#1d1f26
 
+ hi Normal guibg=NONE ctermbg=NONE
+ hi EndOfBuffer guibg=NONE ctermbg=NONE
+

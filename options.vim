@@ -1,8 +1,7 @@
-autocmd GUIEnter * simalt ~x
+"autocmd GUIEnter * simalt ~x
 set number
 set relativenumber
 
-filetype plugin indent on
 "set autochdir
 set hidden
 "set hlsearch
@@ -17,7 +16,7 @@ set nowrap
 set colorcolumn=80
 set backspace=indent,eol,start
 set encoding=utf-8 
-set guifont=Iosevka_NFM:h17":cANSI:qDRAFT set guioptions-=m set guioptions-=T
+set guifont=Iosevka_NFM:h15":cANSI:qDRAFT set guioptions-=m set guioptions-=T
 set scrolloff=10
 set guioptions-=r 
 set guioptions-=L

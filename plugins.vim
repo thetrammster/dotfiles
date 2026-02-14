@@ -22,4 +22,5 @@ call plug#begin()
     Plug 'voldikss/vim-floaterm'
     Plug 'skywind3000/asynctasks.vim'
     Plug 'skywind3000/asyncrun.vim'
+    Plug 'tribela/vim-transparent' 
 call plug#end()
